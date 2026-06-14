@@ -1,0 +1,15 @@
+# Runtime / arquivos locais
+config.json
+pc_monitor.log
+__pycache__/
+*.pyc
+
+# Bibliotecas baixadas pelo setup.ps1 (nao versionar binarios de terceiros)
+lib/
+
+# Temporarios de teste / capturas de tela / atalhos
+_*.py
+_*.txt
+_*.ps1
+_*.png
+*.lnk
